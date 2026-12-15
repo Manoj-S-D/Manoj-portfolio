@@ -179,3 +179,14 @@ html.motion-ready .reveal-in.is-visible{opacity:1;transform:translateY(0)}
 .brand{transition:transform .25s}.brand:hover{transform:translateY(-1px)}
 .hero-reassurance{animation:headline-arrive .65s .45s both}
 @media(prefers-reduced-motion:reduce){html.motion-ready .reveal-in{opacity:1;transform:none;transition:none}.hero-reassurance{animation:none}}
+
+@media(max-width:760px) and (min-width:651px){
+  .topbar{padding-inline:24px}
+  .nav{gap:13px;font-size:9px;white-space:nowrap}
+  .nav-contact{padding:9px 10px}
+  .nav-contact span{margin-left:5px}
+}
+@media(max-width:650px){
+  .hero-layout{grid-template-columns:1fr;gap:29px}
+  .hero-art{width:100%}
+}

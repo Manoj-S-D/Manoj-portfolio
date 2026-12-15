@@ -190,3 +190,4 @@ html.motion-ready .reveal-in.is-visible{opacity:1;transform:translateY(0)}
   .hero-layout{grid-template-columns:1fr;gap:29px}
   .hero-art{width:100%}
 }
+@media(max-width:760px) and (min-width:651px){.hero h1{font-size:48px;letter-spacing:-3.5px}.hero h1 em{letter-spacing:-3.5px}}

@@ -76,3 +76,5 @@
   .form-submit-row .contact-button{align-self:flex-start}
   .form-privacy{font-size:8px}
 }
+
+.form-privacy a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
